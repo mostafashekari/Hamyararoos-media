@@ -1,5 +1,7 @@
 # Hamyararoos media backup
 
-Media snapshots are stored as downloadable assets under [Releases](../../releases), not in Git history.
+- [Browse or download individual files](./uploads/) with the original folder structure.
+- [Index for large folders](./media-index/) for additional individual file links.
+- [Download the complete archive from Releases](../../releases).
 
-Each snapshot contains only the `uploads/` tree. See the release notes for its SHA-256 checksum and file count. No database or application configuration is included.
+This snapshot contains 9,819 media files. No database or application configuration is included.
